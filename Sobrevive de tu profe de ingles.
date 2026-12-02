@@ -1,0 +1,36 @@
+# structure
+
+def good_morning():
+    print("You say back good morning, he gave you extra points. Good Ending!")
+
+def do_nothing():
+    print("You do nothing. Nothing happened. Neutral ending.")
+
+def referral():
+    print("You say something bad. Mr. Chambeador sends you for a referral. Bad ending, you lose.")
+
+def invalid():
+    print("Invalid option. For being a rat, you, yourself go for a referral and acknowledge your mistake.")
+
+# The game itself
+
+print("Mr. Chambeador (your teacher) says good morning guys.")
+
+print("You have 3 options:")
+
+print("Good morning")
+print("Do nothing")
+print("Go for a referrall")
+
+print("Type in your answer.")
+print("The answers are case sensitive, be careful.")
+
+match input("What will it be?")
+    case "Good morning":
+        good_morning()
+    case "Do nothing":
+        do_nothing()
+    case "Go for a referral":
+        referral()
+    case _:
+        invalid()
