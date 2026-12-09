@@ -1,0 +1,10 @@
+documents_left = []
+
+for document in range(5, 101):
+    documents = document
+    documents_left.append(documents)
+    
+print("We still need to classify these documents, minimum means less importance, maximum means more importance, and the sum is for grouping:\n")
+print(min(documents_left))
+print(max(documents_left))
+print(sum(documents_left))
