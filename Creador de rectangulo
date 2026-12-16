@@ -1,0 +1,7 @@
+enter_width = int(input("Enter the width of the rectangle:"))
+
+print("0" * enter_width)
+print("0" * enter_width)
+print("0" * enter_width)
+print("0" * enter_width)
+print("0" * enter_width)
