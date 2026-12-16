@@ -20,12 +20,12 @@ print("You have 3 options:")
 
 print("Good morning")
 print("Do nothing")
-print("Go for a referrall")
+print("Go for a referral")
 
 print("Type in your answer.")
 print("The answers are case sensitive, be careful.")
 
-match input("What will it be?")
+match input("What will it be?"):
     case "Good morning":
         good_morning()
     case "Do nothing":
