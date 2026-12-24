@@ -1,0 +1,180 @@
+import sys
+
+users = {
+    "user1": {
+        "username": "elvato123",
+        "first_name": "Mr.",
+        "last_name": "Chambeador",
+        "password": "ewey123"
+    },
+    
+    "user2": {
+        "username": "quieroqueque123",
+        "first_name": "Wey",
+        "last_name": "Chambeador",
+        "password": "byebye123"
+    }
+    
+}
+
+print("Welcome back!")
+print("Today, your task will be to find the passwords. Follow the clues.")
+
+print("You have these accounts:")
+print("user1")
+print("user2\n")
+var = input("Choose a user:")
+# Apply the lower method to the var variable.
+lower = var.lower()
+
+if lower == "user1":
+    # This starts the road if user1 was chosen. It's different with user2
+    print("Alright! Let's dive into this.")
+    # Assess users interest if they wish to continue.
+    var3 = input("This one has quite a lot of verifications. Do you wish to still"
+          " continue? (y/n)\n")
+    if var3 == "y":
+        print("Nice. Let's go!")
+        # First question. This gets the username.
+        var4 = int(input("We have to find the username. Find the answer to 200 x 15:"))
+        if var4 == 3000:
+            print("Correct!")
+            print("The username is 'elvato123'")
+        else:
+            print("Are you the reason they made 'for dummies' books? It was 3000")
+            sys.exit()
+        print("Change the username to get rid of risks:")
+        var5 = input("Enter your username:")
+        if var5 == "elvato123":
+            print("I mean, it's just an username. I will let it pass. Choose a different one next time.\n")    
+        print(f"{var5} sounds good, hopefully it is a strong one!\n")
+        print("Now we have to get the passwords.\n")
+        
+        # Second question. Get the password.
+        print("Oh no, we ran into a firewall!\n")
+        var6 = input("What is the symbol of the imaginary number (square root of 1)?\n")
+        if var6 == "i":
+            print("Nicely done! You broke the firewall")   
+        else:
+            print("How do you not know this? The answer is 'i'")
+            sys.exit()   
+        
+        # Replace the password
+        print("Good job on that. The password was 'ewey123'\n")
+        var7 = input("Replace the password, dude:")
+        if var7 == "ewey123":
+            print("Don't be a rat. Choose a different one next time.")
+            sys.exit()
+        print(f"So, {var7} it is!\n")
+        
+        # Third question. Get inside the bank account.
+        print("We have reached the dashboard for the account. Good job!")
+        var8 = input("Now, what does the symbol of sigma (∑) mean in math (hint, it is related to sums)? One word.")
+        
+        if var8.lower() == "summation":
+            print("Correct! You sure know your stuff.\n")
+        else:
+            print("You are a dummy. It was summation.")
+            sys.exit()
+            
+        print("Congratulations, you have entered the bank account of what used to be elvato123!")
+        print("There is 3$ in here. All that just for 3 dolla dolla?")
+        
+        print("You just decided to take 1$ in shame. But, you found the owner's"
+              " real name!\n")
+        print(f"First name: {users["user1"]["first_name"]}")
+        print(f"Last name: {users["user1"]["last_name"]}")
+        
+        # Leak or not to leak. That is the question.
+        var10 = input("Leak the owner's name? (y/n)")
+        if var10 == "y":
+            print("Poor guy. You found out he is an english teacher.")
+        elif var10 == "n":
+            print("How nice of you! You didn't leak his name.")
+        else:
+            print("For choosing an invalid option, you should leak your's.")
+            sys.exit()
+        
+        print("Well, all that just for 1$. Not even enough for a pack of gum.")
+                    
+    elif var3 == "n":
+        # End program for not accepting
+        print("Oh well. See you later!")
+        sys.exit()
+    else:
+        # End program as a punishment.
+        print("Not a valid option. Program has been exited.")
+        sys.exit()
+    
+elif lower == "user2":
+    # Starts the game if user2 was chosen. Different from user1.
+    print("Good choice! This one has a lot of money stored.")
+    print("Hopefully you know a bit about linux root directories and commands!\n")
+    
+    # First question. Catch the username!
+    print("We start aggressive! Right into the grain.")
+    var11 = input("What command prints the current working directory?")
+    if var11 == "pwd":
+        print(f"Nice one! You are tech savvy. Username is '{users["user2"]["username"]}'\n")
+    else:
+        print("If you don't use linux, it's okay. Still, get out!")
+        sys.exit()
+    
+    # Replace the username.
+    print("Very well! We got the username.")
+    var12 = input("Change the username:\n")
+    if var12 == "quieroqueque123":
+        print("Use a different one. It's just a username, i will let it pass.\n")
+    print(f"Excellent! {var12} is good.\n")
+    
+    # Gotta catch them all! Get the password. Second question.
+    print("Now we need the password, bro.\n")
+    var13 = input("What directory is the bootloader in?")
+    if var13 == "/boot":
+        print("Correct! I wouldn't delete that one if i were you. The password"
+              f" is {users["user2"]["password"]}")
+    else:
+        print("You don't know how your OS /boot's? Because /boot is the answer.")
+        sys.exit()
+    
+    # Replace the password.
+    print("Now we got the password.")
+    var14 = input("Replace the password, my man:\n")
+    print(f"{var14}. Truly majestic.")
+    if var14 == "byebye123":
+        print("byebye123! Because that's the password, byebye123. Make a diffe"
+              "rent one next time!")
+        sys.exit()
+    
+    # Boom! Now try to log in. Third question.
+    print(f"We are on the {users["user2"]["username"]}'s dashboard! Or now known"
+          f" as {var13}.\n")
+    var15 = input("What directory stores system-wide config files in linux?")
+    if var15 == "/etc":
+        print("I hate config files. Do you aswell? You have logged in.\n")
+    else:
+        print("Atleast you didn't type /tmp. Wait, did you?")
+        sys.exit()
+    
+    # We are inside the bank account!
+    print("We are in!\n")
+    print("Good lord! This bank account has 3 trillion dollas in it!")
+    print("You take them all, but leave a 1$ as a taunt.\n")
+    
+    print("Oh, you got their name!")
+    print(f"First: {users["user2"]["first_name"]}")
+    print(f"Last: {users["user2"]["last_name"]}")
+    
+    final_var = input("Do you wish to leak it? (y/n)")
+    if final_var == "y":
+        print("Oh, that poor man. He got doxxed shortly after")
+    elif final_var == "n":
+        print("What a merciful being!")
+    else:
+        print("Invalid, my bro.")
+        sys.exit()
+        
+    print("Well, your penthouse is warm and cozy, isn't it?") 
+    
+else:
+    print("Invalid input. Choose one of the two above.")
